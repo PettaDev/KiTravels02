@@ -10,6 +10,7 @@ import { News } from './components/News';
 import { ContactForm } from './components/ContactForm';
 import { AuthModal } from './components/AuthModal';
 import { Footer } from './components/Footer';
+import { TravelPlanner } from './components/TravelPlanner';
 import { useState } from 'react';
 
 function App() {
@@ -28,22 +29,26 @@ function App() {
   } = useModal('viagens', dbData.viagens);
 
   const heroBg = `${process.env.PUBLIC_URL}/maldivas.png`;
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <div className="page">
-      <nav className="navbar">
-        <div className="logo">KI TRAVELS</div>
-        <div className="nav-links">
-          {sections.map((s) => (
-            <a key={s.id} href={`#${s.id}`}>
-              {s.label}
-            </a>
-          ))}
-          <button className="nav-auth" onClick={() => setAuthOpen(true)}>
-            Entrar
+        <nav className="navbar">
+          <div className="logo">KI TRAVELS</div>
+          <button className="nav-toggle" onClick={() => setMenuOpen((v) => !v)} aria-label="Abrir menu">
+            ☰
           </button>
-        </div>
-      </nav>
+          <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
+            {sections.map((s) => (
+              <a key={s.id} href={`#${s.id}`} onClick={() => setMenuOpen(false)}>
+                {s.label}
+              </a>
+            ))}
+            <button className="nav-auth" onClick={() => { setAuthOpen(true); setMenuOpen(false); }}>
+              Entrar
+            </button>
+          </div>
+        </nav>
 
       <Hero
         heroOptions={heroOptions}
@@ -63,6 +68,8 @@ function App() {
       <News items={newsItems} />
 
       <div className="section-divider" />
+
+      <TravelPlanner />
 
       <ContactForm />
 

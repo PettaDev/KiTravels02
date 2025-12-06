@@ -1,7 +1,1 @@
-# Node.js artifacts
-KiTravelsWeb/project-bd/node_modules/
-
-# .NET build/output artifacts
-KiTravelsApi/bin/
-KiTravelsApi/obj/
-KiTravelsApi/.vs/
+node_modules/

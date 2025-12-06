@@ -3,6 +3,8 @@ export const sections = [
   { id: 'destinos', label: 'Destinos' },
   { id: 'blog', label: 'Blog' },
   { id: 'novidades', label: 'Novidades' },
+  { id: 'gerador-ia', label: 'Gerador IA' },
+  { id: 'formulario', label: 'Formulario' },
   { id: 'contato', label: 'Contato' },
 ];
 
@@ -48,35 +50,46 @@ export const blogPosts = [
   {
     title: 'Top 5 praias para 2025',
     date: 'Jan 12, 2025',
-    excerpt: 'Uma curadoria de praias brasileiras com voo fácil e ótimas diárias.',
+    excerpt: 'Uma curadoria de praias brasileiras com voo facil e otimas diarias.',
+    content:
+      'Nordeste em alta com trechos aereos mais baratos na baixa temporada. Incluimos Jericoacoara, Maragogi e Itacare com roteiros de 4 a 6 dias, custos medios de alimentacao e dicas de pousadas pet friendly.',
   },
   {
     title: 'Checklist para viagem em grupo',
     date: 'Fev 02, 2025',
-    excerpt: 'Roteiros, divisão de gastos e como evitar perrengues com amigos.',
+    excerpt: 'Roteiros, divisao de gastos e como evitar perrengues com amigos.',
+    content:
+      'Use um cofre de gastos por categoria, defina um responsavel por transporte e outro por hospedagem, e valide horarios no dia anterior. Incluimos briefing pre-viagem, modelo de rateio e combinados para evitar atritos.',
   },
   {
     title: 'Como escolher a moeda da viagem',
     date: 'Mar 18, 2025',
-    excerpt: 'Dicas para definir a moeda principal e evitar taxas desnecessárias.',
+    excerpt: 'Dicas para definir a moeda principal e evitar taxas desnecessarias.',
+    content:
+      'Priorize a moeda local quando o pais for dolarizado; leve cartao com IOF reduzido para emergencias. Exemplos de EUR, USD e ARS com teto de cambio, melhor dia para comprar e limites diarios de saque.',
   },
 ];
 
 export const newsItems = [
   {
-    title: 'Nova integração com voos',
-    tag: 'Atualização',
-    desc: 'Cadastro de voos com classe e bagagem já disponível.',
+    title: 'Nova integracao com voos',
+    tag: 'Atualizacao',
+    desc: 'Cadastro de voos com classe e bagagem ja disponivel.',
   },
   {
     title: 'Categorias de gastos revisadas',
     tag: 'Produto',
-    desc: 'Melhoramos os códigos e descrições para ficar mais claro no app.',
+    desc: 'Melhoramos codigos e descricoes para ficar mais claro no app.',
   },
   {
     title: 'Roteiros com itens ordenados',
-    tag: 'Lançamento',
-    desc: 'Itens de roteiro agora suportam ordem e horários na mesma tela.',
+    tag: 'Lancamento',
+    desc: 'Itens de roteiro agora suportam ordem e horarios na mesma tela.',
+  },
+  {
+    title: 'Gerador de roteiro com IA',
+    tag: 'IA',
+    desc: 'Crie 3 cidades por pais, veja bandeira e descricoes longas e salve direto no banco.',
   },
 ];
 

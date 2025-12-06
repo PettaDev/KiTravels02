@@ -5,7 +5,7 @@ export function News({ items }) {
     <section id="novidades" className="section news">
       <div className="section-head">
         <p className="eyebrow">Novidades</p>
-        <h2>Atualizações do projeto</h2>
+        <h2>Atualizacoes do projeto</h2>
         <p>Fique por dentro do que mudou no KiTravels.</p>
       </div>
       <div className="news-list">
@@ -20,4 +20,3 @@ export function News({ items }) {
     </section>
   );
 }
-

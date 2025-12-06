@@ -1,6 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 export function Blog({ posts }) {
+  const [expanded, setExpanded] = useState({});
+
+  const toggle = (title) => {
+    setExpanded((prev) => ({ ...prev, [title]: !prev[title] }));
+  };
+
   return (
     <section id="blog" className="section">
       <div className="section-head">
@@ -14,13 +20,19 @@ export function Blog({ posts }) {
             <p className="news-date">{post.date}</p>
             <h3>{post.title}</h3>
             <p>{post.excerpt}</p>
-            <a className="link" href="#contato">
-              Ler mais
-            </a>
+            {expanded[post.title] && post.content && (
+              <p className="blog-details">{post.content}</p>
+            )}
+            <button
+              type="button"
+              className="link link-button"
+              onClick={() => toggle(post.title)}
+            >
+              {expanded[post.title] ? 'Ler menos' : 'Ler mais'}
+            </button>
           </div>
         ))}
       </div>
     </section>
   );
 }
-
